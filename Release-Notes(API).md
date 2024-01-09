@@ -1,3 +1,17 @@
+## 1.1.5
+January 10, 2024
+
+**New Features**
+
+* 개발 환경을 개선하였습니다.
+
+**Bug Fixes**
+
+* CI/CD 과정 내 더 이상 사용되지 않는(deprecated) 패키지를 현행되는 것으로 교체하였습니다.
+* 로그 가져오기 API에서 `WRITING/SEND` 로그가 표출될 때 `mid` 항목이 누락되는 오류를 해결하였습니다.
+
+<br>
+
 ## 1.1.4
 December 27, 2023
 
