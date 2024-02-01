@@ -1,5 +1,5 @@
 ## 2.0.1
-February 1, 2024
+February 2, 2024
 
 **Bug Fixes**
 
