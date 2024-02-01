@@ -1,3 +1,14 @@
+## 1.1.17
+February 2, 2024
+
+**New Features**
+
+* 더욱 RESTful해진 제2 버전의 API를 전면 적용하였습니다.
+
+**Bug Fixes**
+
+* 몇몇 오타를 정정하였습니다.
+
 ## 1.1.16
 January 14, 2024
 
