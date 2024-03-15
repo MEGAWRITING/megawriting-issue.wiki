@@ -1,3 +1,14 @@
+## 1.2.2
+March 16, 2024
+
+**Bug Fixes**
+
+* 회원 정보를 수정할 때 발생하던 중대한 오류를 해결하였습니다.
+* 일부 상황에서 로그인할 경우 'Settings' 탭이 나타나지 않는 오류를 해결하였습니다.
+* 모바일 환경에서 바텀시트(Bottom Sheet)의 버튼 부분이 가려지는 문제를 해결하였습니다. [#4](https://github.com/MEGAWRITING/megawriting-issue/issues/4)
+
+<br>
+
 ## 1.2.1
 March 9, 2024
 
