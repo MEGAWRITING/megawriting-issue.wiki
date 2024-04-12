@@ -1,3 +1,14 @@
+## 2.2.3
+April 13, 2024
+
+**Security Patch**
+
+* 보고된 `CVE-2024-21507` 보안 취약점을 해결하였습니다. (Severity: Moderate)
+* 보고된 `CVE-2024-21508` 보안 취약점을 해결하였습니다. (Severity: Critical)
+* 보고된 `CVE-2024-21509` 보안 취약점을 해결하였습니다. (Severity: Moderate)
+
+<br>
+
 ## 2.2.2
 April 1, 2024
 
