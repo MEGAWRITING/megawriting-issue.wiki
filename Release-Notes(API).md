@@ -1,3 +1,17 @@
+## 2.2.4
+April 25, 2024
+
+**New Features**
+
+* `robots.txt`를 추가하여 불필요한 크롤링을 예방합니다.
+
+**Security Patch**
+
+* 보고된 `CVE-2024-21511` 보안 취약점을 해결하였습니다. (Severity: Critical)
+
+<br>
+
+
 ## 2.2.3
 April 13, 2024
 
