@@ -1,3 +1,16 @@
+## 2.3.0
+June 3, 2024
+
+**New Features**
+
+* 학급(`classroom`) 관련 API가 추가되었습니다.
+
+**Security Patch**
+
+* 보고된 `CVE-2024-21512` 보안 취약점을 해결하였습니다. (Severity: High)
+
+<br>
+
 ## 2.2.4
 April 25, 2024
 
