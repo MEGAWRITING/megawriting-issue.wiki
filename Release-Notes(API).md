@@ -1,3 +1,16 @@
+## 2.3.3
+June 17, 2024
+
+**New Features**
+
+* 개발 환경을 개선하였습니다.
+
+**Security Patch**
+
+* 보고된 `CVE-2024-4068` 보안 취약점을 해결하였습니다. (Severity: High)
+
+<br>
+
 ## 2.3.2
 June 13, 2024
 
