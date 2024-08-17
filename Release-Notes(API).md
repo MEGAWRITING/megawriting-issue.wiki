@@ -1,3 +1,12 @@
+## 2.4.3
+August 17, 2024
+
+**Security Patch**
+
+* 보고된 `CVE-2024-41818` 보안 취약점을 해결하였습니다. (Severity: High)
+
+<br>
+
 ## 2.4.2
 July 9, 2024
 
