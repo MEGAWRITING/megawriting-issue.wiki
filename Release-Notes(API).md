@@ -1,3 +1,16 @@
+## 2.4.5
+September 22, 2024
+
+**Security Patch**
+
+* 보고된 `CVE-2024-45590` 보안 취약점을 해결하였습니다. (Severity: High)
+* 보고된 `CVE-2024-45296` 보안 취약점을 해결하였습니다. (Severity: High)
+* 보고된 `CVE-2024-43796` 보안 취약점을 해결하였습니다. (Severity: Moderate)
+* 보고된 `CVE-2024-43799` 보안 취약점을 해결하였습니다. (Severity: Moderate)
+* 보고된 `CVE-2024-43800` 보안 취약점을 해결하였습니다. (Severity: Moderate)
+
+<br>
+
 ## 2.4.4
 September 8, 2024
 
