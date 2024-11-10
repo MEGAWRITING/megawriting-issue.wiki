@@ -1,3 +1,15 @@
+## 2.4.6
+November 11, 2024
+
+**Security Patch**
+* 보고된 `CVE-2024-47764` 보안 취약점을 해결하였습니다. (Severity: Low)
+
+**Something Trivial**
+
+* 개발 환경을 개선하였습니다.
+
+<br>
+
 ## 2.4.5
 September 22, 2024
 
